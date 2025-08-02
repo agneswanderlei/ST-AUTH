@@ -1,0 +1,49 @@
+api_key: gfas8ousoh3mb9tpolrypm4975tkbrnp
+cookie:
+  expiry_days: 30
+  key: some_key
+  name: some_name
+credentials:
+  usernames:
+    admin:
+      email: admin@gmail.com
+      failed_login_attempts: 0
+      first_name: admin
+      last_name: Briggs
+      logged_in: false
+      password: $2b$12$RYbWWUsEpoMkmEgBYiEIcuH5H1B7WDNxJASaw8p1Eelnj6ZSHXgC2
+      roles:
+      - viewer
+    agnesjulio:
+      email: agnes.julio.aj@gmail.com
+      failed_login_attempts: 0
+      first_name: Agnes
+      last_name: Wanderlei
+      logged_in: false
+      password: $2b$12$UuCVxfGoCIj1dZCdrKKUwO7i5S9Zvuq/wjSzf4VCi/Lrj1Icl4PRG
+      roles:
+      - admin
+      - editor
+      - viewer
+    santi:
+      email: deivison.santiago@gmail.com
+      failed_login_attempts: 0
+      first_name: Deivison
+      last_name: ' '
+      logged_in: false
+      password: ''
+      roles:
+      - viewer
+oauth2:
+  google:
+    client_id: null
+    client_secret: null
+    redirect_uri: null
+  microsoft:
+    client_id: null
+    client_secret: null
+    redirect_uri: null
+    tenant_id: null
+pre-authorized:
+  emails:
+  - melsby@gmail.com

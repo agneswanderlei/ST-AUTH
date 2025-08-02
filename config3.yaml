@@ -1,0 +1,13 @@
+credentials:
+  usernames:
+    agnes:
+      email: agnes@email.com
+      name: Agnes
+      password: $2b$12$...  # Hash gerado com stauth.Hasher
+cookie:
+  name: my_app
+  key: secret_key
+  expiry_days: 30
+pre-authorized:
+  emails:
+    - newuser@email.com
